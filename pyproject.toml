@@ -60,7 +60,7 @@ all = [
 ]
 
 [tool.setuptools]
-packages = {find = {}}  # Auto-discover all packages
+packages = {find = {include = ["lleaves*"]}}  # Don't ship tests, benchmarks or docs
 
 [tool.setuptools_scm]
 write_to = "lleaves/_version.py"
