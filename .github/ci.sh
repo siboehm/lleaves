@@ -10,7 +10,7 @@ uv pip install --system -e ".[test,benchmark]"
 pytest -v tests
 
 # Check documentation build only in one job
-if [ "${PYTHON_VERSION}" = "3.9" ]; then
+if [ "${PYTHON_VERSION}" = "3.14" ]; then
   # Install documentation dependencies
   uv pip install --system -e ".[docs]"
 
