@@ -34,7 +34,7 @@ def compile_to_module(
     target_machine = get_target_machine()
 
     # Create pipeline tuning options with opt_level 3 equivalent (speed_level=3)
-    pto = llvm.PipelineTuningOptions(speed_level=3, size_level=0)
+    pto = llvm.PipelineTuningOptions(speed_level=3)
 
     if finline:
         # Enable loop unrolling and vectorization for inlining equivalent
