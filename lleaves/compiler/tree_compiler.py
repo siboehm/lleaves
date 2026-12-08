@@ -30,7 +30,7 @@ def compile_to_module(
     if os.environ.get("LLEAVES_PRINT_UNOPTIMIZED_IR") == "1":
         print(module)
 
-    # Create optimizer using new pass manager API (llvmlite >= 0.42)
+    # Create optimizer using new pass manager API (llvmlite >= 0.44)
     target_machine = get_target_machine()
 
     # Create pipeline tuning options with opt_level 3 equivalent (speed_level=3)

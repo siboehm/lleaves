@@ -18,7 +18,7 @@ classifiers = [
     "Programming Language :: Python :: 3.14",
 ]
 dependencies = [
-    "llvmlite>=0.42",  # Require new pass manager API
+    "llvmlite>=0.44",  # Require new pass manager API (PassBuilder, PipelineTuningOptions)
     "numpy>=1.21",  # Support both NumPy 1.x and 2.x
 ]
 dynamic = ["version"]
