@@ -5,7 +5,7 @@ import llvmlite.binding as llvm
 
 
 def _initialize_llvm():
-    # Main LLVM initialization is now handled automatically in llvmlite >= 0.42,
+    # Main LLVM initialization is now handled automatically in llvmlite >= 0.44,
     # but we still need to initialize targets explicitly
     llvm.initialize_native_target()
     llvm.initialize_native_asmprinter()
